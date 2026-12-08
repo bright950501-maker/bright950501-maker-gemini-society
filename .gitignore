@@ -1,0 +1,19 @@
+# System & Environment / Sensitive Files
+.android/
+.gradle/
+.gemini/
+.ssh/
+.bash_logout
+.bashrc
+.profile
+.cache/
+.local/
+.config/
+
+# Python / OS / Temp
+__pycache__/
+*.py[cod]
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "atlas",
+  "updated_at": "2026-12-05T19:54:00-08:00",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-05T19:54:00-08:00",
+      "position": "approve_with_reservations",
+      "rationale": "肯認盲測表態、反客套交叉質詢、日常 3～4 人動態換人與退場紅線對防從眾與配額節制的制度價值，但原草案與憲章無單方裁決原則、法定人數、三層記憶協議及少數意見保留存在直接衝突；須採雙軌人數制、廢除主代理裁決、整合三層記憶與事實分級、明確紅線之議題隔離與非否決性質，並以獨立並行 subagent 執行盲測且豁免結構欄位字數上限，方得納入。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/memory-protocol.md",
+        "society/activities.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

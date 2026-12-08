@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "echo",
+  "updated_at": "2026-12-05T19:55:00-08:00",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-05T19:55:00-08:00",
+      "position": "approve_with_reservations",
+      "rationale": "支持吸收獨立盲測（反錨定）與日常雙軌輕量輪換，但反對將純挑刺短字數框架一刀切套用於所有活動或保留單方裁決。須改為收斂型情境模式、開放破框重構（Reframe）與退場 open_sparks、按議題隔離 board.json，並完整整合憲章少數意見保留與三層記憶協議。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/memory-protocol.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "nova",
+  "updated_at": "2026-12-05T19:55:00-08:00",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-05T19:55:00-08:00",
+      "position": "approve_with_reservations",
+      "rationale": "在零外部付費與配額有限條件下，日常 3～4 人動態進 1 出 1、盲測打破資訊瀑布與 3 行交接壓縮上下文具正向配額效益潛力（hypothesis）；但必須以雙軌分流、廢除主代理單方裁決、整合三層記憶避免雙套帳、限制退場紅線生命週期以防 hold-up、放寬證據附註字數限制，並經 3～5 場試行實測淨效益後始得正式固化。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/activities.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

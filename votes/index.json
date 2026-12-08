@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "collection": "votes",
+  "description": "獨立投票紀錄索引",
+  "updated_at": "2026-12-05T19:56:00-08:00",
+  "entries": [
+    {
+      "id": "VOTE-20261205-001",
+      "proposal_id": "PROP-20261205-001",
+      "title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "vote_type": "governance_change",
+      "result": "passed",
+      "tally": {
+        "approve": 0,
+        "approve_with_reservations": 7,
+        "reject": 1,
+        "abstain": 0,
+        "total_cast": 8
+      },
+      "closed_at": "2026-12-05T19:56:00-08:00",
+      "file": "votes/VOTE-20261205-001-dynamic-council-adoption.json"
+    }
+  ]
+}

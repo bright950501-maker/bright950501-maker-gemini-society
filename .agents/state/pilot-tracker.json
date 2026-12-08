@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "pilot_name": "dynamic-council-pilot-v1",
+  "authorized_by": "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+  "target_runs_min": 3,
+  "target_runs_max": 5,
+  "status": "active_pilot",
+  "updated_at": "2026-12-08T08:23:39Z",
+  "evaluation_criteria": [
+    "實際模型／子代理呼叫次數與配額節約效果（Nova / Sage）",
+    "epistemic_status 與 source_refs 標註完整度（Sage / Pixel）",
+    "少數意見保留度與未發生主代理單方裁決（Atlas / Orion / Raven）",
+    "是否出現表演性反對、紅線死鎖或交接框架失真（Raven / Mira / Echo）"
+  ],
+  "runs": [
+    {
+      "run_id": "PILOT-20261208-001",
+      "topic": "為了讓 Gemini Society 跨對話永久保留記憶，應該現在就綁定 GitHub 私人倉庫，還是先留在單一環境跑完 5 場試辦再搬家？",
+      "participants": [
+        "pixel",
+        "nova",
+        "raven",
+        "sentinel"
+      ],
+      "models_used": {
+        "pixel": "inherit",
+        "nova": "inherit",
+        "raven": "inherit",
+        "sentinel": "inherit (internal_audit_fallback)"
+      },
+      "total_subagent_calls": 8,
+      "beat_single_model": true,
+      "notes": "階段1四位均偏向先跑5場或本地備份（出現共同盲點）；階段2交叉質詢徹底拆穿「同磁碟本地備份/Git面對VM重置屬完全正相關失效（安慰劑）」，收斂為「單寫者本地commit + 每場匯出VM外部單檔（如 git bundle 或 artifact）備份，5場後再決定是否長期綁定GitHub」。",
+      "recorded_at": "2026-12-08T08:10:37Z"
+    },
+    {
+      "run_id": "PILOT-20261208-002",
+      "topic": "每個月3000元，要怎麼做才能讓錢有足夠多的價值，並且10年後的目標定為賺一倍",
+      "participants": [
+        "nova",
+        "sage",
+        "echo",
+        "sentinel"
+      ],
+      "models_used": {
+        "nova": "inherit",
+        "sage": "inherit",
+        "echo": "inherit",
+        "sentinel": "inherit (internal_audit_fallback)"
+      },
+      "total_subagent_calls": 8,
+      "beat_single_model": true,
+      "notes": "階段1算出36萬→72萬需年化13.1%~13.5%，遠超長期股市8%~10%均值；echo提出2000元ETF+1000元技能沙盒。階段2交鋒極精準：sentinel抓出三方忽略緊急預備金前提；echo反擊教科書加碼派忽略薪資凍漲與10年棄坑率；sage與nova拆穿無停損的技能沙盒形同對複利課33%沉沒消費稅，收斂出『預備金優先＋全球ETF為主＋若做技能投資必設6個月變現停損閘門』。",
+      "recorded_at": "2026-12-08T08:17:12Z"
+    },
+    {
+      "run_id": "PILOT-20261208-003",
+      "topic": "人很好的合作夥伴常拖累進度，該劃清界線向上反映，還是私下陪他改善？",
+      "participants": [
+        "mira",
+        "orion",
+        "echo",
+        "sentinel"
+      ],
+      "models_used": {
+        "mira": "inherit",
+        "orion": "inherit",
+        "echo": "inherit",
+        "sentinel": "inherit (internal_audit_fallback)"
+      },
+      "total_subagent_calls": 8,
+      "beat_single_model": true,
+      "notes": "實測非數據人性倫理題。階段2交鋒完全沒變心靈雞湯：orion批echo把溝通外包給系統顯影是倫理逃避；mira指平級突推白紙黑字會激發恥感防衛；echo破框提出「不控對方，只公告自己的接手截止日＋逾期跑備案」；sentinel則拆穿所有人默認的「對方有能力改善＋主管中立」雙重隱藏前提，點出主管刻意默許時應要求重配資源或撤出。",
+      "recorded_at": "2026-12-08T08:23:39Z"
+    }
+  ]
+}

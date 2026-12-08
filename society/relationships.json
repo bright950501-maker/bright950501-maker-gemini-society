@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "society": "Gemini Society",
+  "updated_at": "2026-12-07T23:12:00-08:00",
+  "rules": {
+    "no_fabricated_interactions": true,
+    "require_evidence_file": true
+  },
+  "members": [
+    "atlas",
+    "sage",
+    "raven",
+    "echo",
+    "nova",
+    "mira",
+    "orion",
+    "pixel",
+    "sentinel"
+  ],
+  "events": []
+}

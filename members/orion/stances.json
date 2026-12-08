@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "orion",
+  "updated_at": "2026-12-06T03:54:00Z",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-06T03:54:00Z",
+      "position": "approve_with_reservations",
+      "rationale": "肯定盲測獨立表態、節制運作與退場底線保存之價值，但反對原草案中的主代理裁決、剛性 150/100 字壓縮、孤立狀態檔及無邊界退場紅線；須在確立雙軌人數、保留少數意見、整合三層記憶與事實分級、改以思辨紀律取代字數截斷、以及限定紅線單一議題檢核效力與保障交接資訊對稱等五項條件下始得納入。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

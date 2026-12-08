@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "mira",
+  "updated_at": "2026-12-05T19:54:00-08:00",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-05T19:54:00-08:00",
+      "position": "approve_with_reservations",
+      "rationale": "支持引入盲測獨立表態與反空洞客套機制以降低從眾與錨定偏誤，但須滿足五項保留條件：防範強制挑刺演變為表演性反對與語義錯位、移除主代理裁決並保留少數意見、為退場紅線與交接簡報加上議題生命週期與 epistemic_status 與關鍵假設脈絡、採日常 3～4 人與重大議題 8 人雙軌制、完整整合三層記憶與證據溯源並將字數改為不壓縮證據之建議上限。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/memory-protocol.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

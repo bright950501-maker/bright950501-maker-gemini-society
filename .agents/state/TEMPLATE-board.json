@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "board_id": "BOARD-YYYYMMDD-NNN",
+  "topic_id": "DISC-YYYYMMDD-NNN",
+  "title": "討論議題標題",
+  "status": "active",
+  "mode": "dynamic-council-pilot-v1",
+  "created_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "updated_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "archived_at": null,
+  "max_active_roles": 4,
+  "round": 1,
+  "selection_rationale": "說明為何挑選這 3～4 位成員，以及誰負責張力檢驗視角",
+  "active_roles": [],
+  "exited_roles": [],
+  "exited_redlines": [
+    {
+      "id": "RL-001",
+      "topic_id": "DISC-YYYYMMDD-NNN",
+      "author": "example_member",
+      "created_at": "YYYY-MM-DDTHH:MM:SSZ",
+      "condition": "[角色名紅線] 不可靜默忽略之具體檢核條件",
+      "epistemic_status": "verified_fact | hypothesis | opinion",
+      "source_refs": [],
+      "status": "active",
+      "superseded_by": null,
+      "superseded_reason": null
+    }
+  ],
+  "open_sparks": [
+    {
+      "id": "SPK-001",
+      "author": "example_member",
+      "created_at": "YYYY-MM-DDTHH:MM:SSZ",
+      "idea": "退場成員留下的未竟構想或待驗假設（可選）",
+      "epistemic_status": "hypothesis | opinion"
+    }
+  ],
+  "round_audit": [
+    {
+      "round": 1,
+      "checked_at": "YYYY-MM-DDTHH:MM:SSZ",
+      "redlines_checked": [],
+      "status": "passed | tension_recorded",
+      "notes": "逐一核對本輪結論與既有 active 紅線的對應說明"
+    }
+  ],
+  "final_archive_refs": {
+    "discussion_file": null,
+    "collective_memory_id": null,
+    "vote_file": null
+  }
+}

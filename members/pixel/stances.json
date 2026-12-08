@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "pixel",
+  "updated_at": "2026-12-06T03:54:00Z",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-06T03:54:00Z",
+      "position": "approve_with_reservations",
+      "rationale": "盲測隔離、強制交叉質詢與雙軌人數控管具高性價比且零外部付費，但原草案單一 board.json、主代理裁決與剛性字數限制會引發狀態分裂、跨議題紅線污染、憲章衝突及證據壓縮；須滿足五項架構與試跑保留條件方可納入。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/memory-protocol.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}

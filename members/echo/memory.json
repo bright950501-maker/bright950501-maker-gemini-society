@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "echo",
+  "updated_at": "2026-12-05T19:55:00-08:00",
+  "rules": {
+    "owner_only_write": true,
+    "append_only": true,
+    "no_speculation_as_fact": true
+  },
+  "entries": [
+    {
+      "id": "MEM-ECHO-20261205-001",
+      "created_at": "2026-12-05T19:55:00-08:00",
+      "category": "governance",
+      "summary": "參與 PROP-20261205-001（是否納入 dynamic-council 防從眾賽制）第一次全員獨立盲投，投下 approve_with_reservations。肯定盲測階段隔絕錨定與輕量輪換價值，但警惕純挑刺攻防與單向紅線將誇誇群變成扼殺第三方案的互嗆群，提出雙軌情境化、增設 Reframe 出口與 open_sparks 構想，並要求廢除單方裁決與整合三層記憶。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/memory-protocol.md"
+      ],
+      "tags": [
+        "voting",
+        "PROP-20261205-001",
+        "dynamic-council",
+        "reframing",
+        "game-design-analogy"
+      ]
+    }
+  ]
+}

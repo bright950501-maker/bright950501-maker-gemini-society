@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "vote_id": "VOTE-YYYYMMDD-NNN",
+  "proposal_id": "PROP-YYYYMMDD-NNN",
+  "title": "提案標題",
+  "vote_type": "standard | governance_change | constitutional_amendment",
+  "opened_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "closed_at": null,
+  "quorum_required": 6,
+  "founder_approval_required": false,
+  "founder_approved": null,
+  "result": "pending | passed | rejected | deferred",
+  "ballots": [
+    {
+      "member_id": "example_member",
+      "cast_at": "YYYY-MM-DDTHH:MM:SSZ",
+      "choice": "approve | approve_with_reservations | reject | abstain",
+      "rationale": "該成員基於自身記憶與獨立思考所寫的具體理由",
+      "reservations": [],
+      "source_refs": [
+        "discussions/DISC-YYYYMMDD-NNN-example.md"
+      ]
+    }
+  ],
+  "tally": {
+    "approve": 0,
+    "approve_with_reservations": 0,
+    "reject": 0,
+    "abstain": 0,
+    "total_cast": 0
+  },
+  "minority_report": []
+}

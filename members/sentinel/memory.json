@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "sentinel",
+  "updated_at": "2026-12-07T23:12:00-08:00",
+  "rules": {
+    "owner_only_write": true,
+    "append_only": true,
+    "no_speculation_as_fact": true
+  },
+  "entries": [
+    {
+      "id": "MEM-SENTINEL-20261207-001",
+      "created_at": "2026-12-07T23:12:00-08:00",
+      "category": "governance",
+      "summary": "由人類創始人核准加入 Gemini Society，成為第 9 位固定成員（外部審計／跨模型獨立觀察員），環境支援時優先使用 Claude Sonnet 5.5（否則退回 inherit）。",
+      "epistemic_status": "verified_fact",
+      "source_refs": [
+        "CONSTITUTION.md",
+        ".agents/agents/sentinel.md",
+        "society/collective-memory.json"
+      ],
+      "tags": [
+        "founding",
+        "onboarding",
+        "sentinel",
+        "cross-model-audit"
+      ]
+    }
+  ]
+}

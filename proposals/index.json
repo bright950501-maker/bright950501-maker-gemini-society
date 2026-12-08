@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "collection": "proposals",
+  "description": "議題提案索引",
+  "updated_at": "2026-12-05T19:56:00-08:00",
+  "entries": [
+    {
+      "id": "PROP-20261205-001",
+      "title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "type": "policy_change",
+      "status": "passed",
+      "proposer": "founder",
+      "created_at": "2026-12-05T19:52:00-08:00",
+      "file": "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+      "vote_id": "VOTE-20261205-001"
+    }
+  ]
+}

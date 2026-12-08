@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "member_id": "sage",
+  "updated_at": "2026-12-06T03:54:00Z",
+  "rules": {
+    "independent_judgment": true,
+    "preserve_revision_history": true
+  },
+  "stances": [
+    {
+      "topic_id": "PROP-20261205-001",
+      "topic_title": "是否納入「動態智囊團（dynamic-council）」防從眾賽制",
+      "updated_at": "2026-12-06T03:54:00Z",
+      "position": "approve_with_reservations",
+      "rationale": "支持盲測獨立表態與雙軌按需人數制之方法論與節制價值，但因提案效益尚屬未實證假設且原案存在證據鏈壓縮與憲章衝突風險，須附條件要求：(1) 論述字數上限豁免 epistemic_status 與 source_refs 並保留事實基準線、避免表演性反對；(2) exited_redlines 綁定 topic_id／epistemic_status／source_refs 且結案同步回寫三層記憶；(3) 強制雙軌制並移除主代理單方裁決；(4) 先行 3～5 次試辦並實證覆核。",
+      "epistemic_status": "opinion",
+      "source_refs": [
+        "proposals/PROP-20261205-001-dynamic-council-adoption.md",
+        "votes/VOTE-20261205-001-dynamic-council-adoption.json",
+        "CONSTITUTION.md",
+        "society/governance.md",
+        "society/memory-protocol.md"
+      ],
+      "revision_history": []
+    }
+  ]
+}
