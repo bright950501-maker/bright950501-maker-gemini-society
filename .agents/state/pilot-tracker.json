@@ -5,7 +5,7 @@
   "target_runs_min": 3,
   "target_runs_max": 5,
   "status": "active_pilot",
-  "updated_at": "2026-12-08T08:23:39Z",
+  "updated_at": "2026-12-08T14:45:43Z",
   "evaluation_criteria": [
     "實際模型／子代理呼叫次數與配額節約效果（Nova / Sage）",
     "epistemic_status 與 source_refs 標註完整度（Sage / Pixel）",
@@ -72,6 +72,28 @@
       "beat_single_model": true,
       "notes": "實測非數據人性倫理題。階段2交鋒完全沒變心靈雞湯：orion批echo把溝通外包給系統顯影是倫理逃避；mira指平級突推白紙黑字會激發恥感防衛；echo破框提出「不控對方，只公告自己的接手截止日＋逾期跑備案」；sentinel則拆穿所有人默認的「對方有能力改善＋主管中立」雙重隱藏前提，點出主管刻意默許時應要求重配資源或撤出。",
       "recorded_at": "2026-12-08T08:23:39Z"
+    },
+    {
+      "run_id": "PILOT-20261208-004",
+      "topic": "無合約好友合夥小品牌接獲 30～40 萬大單（需壓 10 萬備貨金）之分潤、出資與產能博弈",
+      "tags": [
+        "dynamic-council",
+        "跨模型驗證",
+        "商業博弈"
+      ],
+      "participants": [
+        "internal_members",
+        "sentinel"
+      ],
+      "models_used": {
+        "controller_and_sentinel": "Claude (cross-model)",
+        "internal_members": "Gemini pro"
+      },
+      "total_subagent_calls": 6,
+      "beat_single_model": "tie",
+      "founder_verdict": "平（跨模型在淨利拆解、簽約責任與自評偏誤審計上大勝單一 AI；談判話術情商小輸；同時抓出主控擅自跳過階段 2 的漏洞並已修補）",
+      "notes": "否決 B 方案(50/50後談)，採 A 修正版(簽約前48h重談真實淨利與工時分配)，C(3.3~6萬買斷含IP切結)為備案；嚴禁無書面獨扛10萬簽約、現金虧損曝險>3萬即縮量或棄單。少數意見：sentinel 提醒80%工時屬主觀自評；raven 點出IP歸屬與滯銷分攤破口。",
+      "recorded_at": "2026-12-08T14:45:43Z"
     }
   ]
 }

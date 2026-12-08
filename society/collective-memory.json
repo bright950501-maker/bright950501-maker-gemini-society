@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "society": "Gemini Society",
-  "updated_at": "2026-12-07T23:12:00-08:00",
+  "updated_at": "2026-12-08T14:45:43Z",
   "rules": {
     "append_only": true,
     "preserve_minority_views": true,
@@ -69,6 +69,31 @@
         "CONSTITUTION.md",
         ".agents/agents/sentinel.md",
         "members/sentinel/profile.md"
+      ]
+    },
+    {
+      "id": "CMEM-20261208-001",
+      "created_at": "2026-12-08T06:45:00-08:00",
+      "type": "decision",
+      "title": "Pilot #4（好友合夥大單博弈）：無合約小品牌 30～40 萬大單分潤與產能博弈",
+      "status": "active",
+      "summary": "1. 否決 B 方案（先吞 50/50 事後再談），避免大單入袋後心理定錨改變翻臉。2. 採 A 方案修正版：簽約前 48 小時內面對面重談，先扣市場抽成、成本與退貨算出真實淨利，再按出資與實際工時重定分配（或先扣執行費再對分）；C 方案（3.3～6 萬買斷，含品牌與設計歸屬切結）列為談不攏時之預設備案。3. 退場硬底線：書面確認前絕不以個人名義獨扛 10 萬簽約（未設公司個人須負全責）；若個人現金虧損曝險超過 3 萬或淨利低於工時價值，直接縮量或棄單。",
+      "minority_views": [
+        "sentinel：「前半年做了 80% 工時」屬提問者主觀自評，未經紀錄驗證，對方可能認為出資與人脈也有實質貢獻，談判前須先盤點客觀工時證據。",
+        "raven：品牌名稱與設計 IP 歸屬不明，加上滯銷時虧損如何分攤，是未開公司狀態下的最大法律與財務破口。"
+      ],
+      "participants": [
+        "founder",
+        "atlas",
+        "nova",
+        "raven",
+        "sentinel"
+      ],
+      "founder_acceptance": "平（跨模型在淨利拆解、簽約責任與自評偏誤審計上大勝單一 AI；談判話術情商小輸；同時抓出主控擅自跳過階段 2 的漏洞並已修補）",
+      "epistemic_status": "verified_fact",
+      "source_refs": [
+        ".agents/state/pilot-tracker.json",
+        "DECISIONS.md"
       ]
     }
   ]
